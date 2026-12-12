@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10121a">
+<title>Privacy Policy — Eternal Beats</title>
+<style>
+:root{color-scheme:dark;--bg:#0d0f16;--line:#2a3144;--text:#f4f6fb;--muted:#a8b0c2;--mint:#74dec8;--panel:#171c29}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.wrap{width:min(820px,calc(100% - 36px));margin:auto}header{padding:24px 0;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.09em;color:var(--text);text-decoration:none}a{color:var(--mint);text-decoration:none}main{padding:52px 0 80px}.eyebrow{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h1{font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:-.04em;margin:12px 0}.date,.intro{color:var(--muted)}.intro{font-size:18px;margin-bottom:34px}h2{font-size:21px;margin:30px 0 8px}p,li{color:#d4d9e5}ul{padding-left:22px}.note{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="./">ETERNAL BEATS</a><a href="terms.html">Terms of Service</a></nav></div></header>
+<main class="wrap">
+<div class="eyebrow">Legal</div><h1>Privacy Policy</h1>
+<p class="date">Effective date: December 12, 2026</p>
+<p class="intro">This Policy explains what information Eternal Beats processes when it operates in a Discord server and how that information is used.</p>
+
+<h2>1. Information processed</h2>
+<p>When online, Eternal Beats receives Discord Gateway events allowed by its configured bot intents. It checks incoming messages to identify its prefix commands. When a command is used, the bot may process the message text and relevant Discord identifiers, including the user's ID, server ID, text-channel ID, and voice-channel ID, to respond and operate the command.</p>
+<p>Messages that are not recognized commands are ignored by the command handler and are not intentionally saved by the bot.</p>
+
+<h2>2. Music requests and temporary data</h2>
+<p>When you request music, the bot may send your search phrase or YouTube URL to yt-dlp and YouTube to find and retrieve the requested audio. Track details, such as title and URL, may be held temporarily in the in-memory music queue. Search results may be cached in memory for up to five minutes to speed up repeated requests.</p>
+<p>The queue and search cache are held in the running bot process and are not designed as permanent storage. They are lost when the process exits or restarts, unless separately captured by the computer or hosting environment.</p>
+
+<h2>3. Message deletion command</h2>
+<p>The <code>;clear</code> command can delete recent messages in the Discord channel where it is used. It requires the invoking user and the bot to have Manage Messages permission. Discord bulk-delete restrictions apply, including the restriction on bulk-deleting messages older than 14 days.</p>
+
+<h2>4. Storage, logs, and sharing</h2>
+<p>The current bot implementation does not intentionally maintain a user database or persist music queues and search-cache entries to a database. It may write technical errors to its process console. If the bot runs on a hosting provider or another computer, that environment may retain operational logs under its own settings and policies.</p>
+<p>Eternal Beats does not sell personal information. Information is processed by Discord and may be processed by YouTube or related tools as necessary to provide their respective services. Those providers handle information under their own privacy policies.</p>
+
+<h2>5. Third-party services</h2>
+<p>Eternal Beats relies on Discord for messaging and voice connections and may rely on YouTube and yt-dlp for finding and streaming audio. Your use of those services is also subject to their terms and privacy policies. The operator does not control their data practices.</p>
+
+<h2>6. Data retention</h2>
+<p>Queue entries and search-cache data are temporary and are kept in memory while the bot process is running, with search-cache entries expiring after up to five minutes. Technical logs, if retained by the operator or hosting environment, may remain for the period configured by that environment.</p>
+
+<h2>7. Your choices</h2>
+<p>You can stop interacting with the bot, ask a server administrator to remove it, or remove it from a server if you have the required permissions. For privacy questions or requests, contact the project operator through the project repository.</p>
+
+<h2>8. Children's privacy</h2>
+<p>Eternal Beats is a general-purpose music bot and is not designed to collect personal information from children. Users must comply with the age requirements and terms that apply to their Discord and third-party accounts. Do not use the bot to request or share content inappropriate for your audience.</p>
+
+<h2>9. Changes to this Policy</h2>
+<p>This Policy may be updated when the bot's features or data practices change. The current version and effective date will be posted on this page.</p>
+
+<h2>10. Contact</h2>
+<p>For privacy questions or requests, contact the project operator through the <a href="https://github.com/ShadowSovereignX/Eternal-Beats/issues">Eternal Beats GitHub repository</a>.</p>
+<p class="note">This Policy describes the current implementation discussed for the bot. Update it before deploying changes that add persistent storage, analytics, new integrations, or other data collection.</p>
+</main>
+<footer><div class="wrap">© 2026 Eternal Beats · <a href="./">Home</a> · <a href="terms.html">Terms of Service</a></div></footer>
+</body>
+</html>
