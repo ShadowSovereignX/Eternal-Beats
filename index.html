@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10121a">
+<meta name="description" content="Official website for Eternal Beats, a Discord music bot.">
+<title>Eternal Beats — Discord Music Bot</title>
+<style>
+:root{color-scheme:dark;--bg:#0d0f16;--panel:#171c29;--line:#2a3144;--text:#f4f6fb;--muted:#a8b0c2;--accent:#a394ff;--mint:#74dec8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(850px 500px at 12% -8%,#30275b 0%,transparent 62%),radial-gradient(650px 450px at 100% 0%,#153a40 0%,transparent 55%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{width:min(1040px,calc(100% - 36px));margin:auto}header{padding:24px 0;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.09em;color:var(--text);text-decoration:none}.links{display:flex;gap:18px;flex-wrap:wrap}.links a,a{color:var(--mint);text-decoration:none}.links a{color:var(--muted);font-size:14px}a:hover{text-decoration:underline}
+main{padding:82px 0 72px}.eyebrow{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}h1{font-size:clamp(42px,8vw,76px);line-height:1.04;letter-spacing:-.055em;margin:16px 0}.lead{max-width:700px;color:var(--muted);font-size:19px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 58px}.button{display:inline-block;padding:12px 18px;border:1px solid var(--line);border-radius:12px;color:var(--text);font-weight:700;background:#ffffff08}.button.primary{background:var(--accent);border-color:var(--accent);color:#11121a}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:linear-gradient(160deg,#1a2030,#121622);border:1px solid var(--line);border-radius:18px;padding:22px}.card h2{font-size:18px;margin:0 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}code{color:#e5ddff}footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:13px}
+@media(max-width:700px){main{padding:56px 0}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation"><a class="brand" href="./">ETERNAL BEATS</a><div class="links"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="https://github.com/ShadowSovereignX/Eternal-Beats">GitHub</a></div></nav></div></header>
+<main class="wrap">
+<div class="eyebrow">Music for Eternal Unity</div>
+<h1>Your music.<br>Your voice channel.</h1>
+<p class="lead">Eternal Beats is a Discord music bot for requesting supported YouTube audio in voice channels. It can join your voice channel automatically, manage a music queue, and respond to simple playback commands.</p>
+<div class="actions"><a class="button primary" href="https://discord.com/developers/applications/1581304117660225548/information">Bot information</a><a class="button" href="https://github.com/ShadowSovereignX/Eternal-Beats">View project on GitHub</a></div>
+<section class="grid" aria-label="Features">
+<article class="card"><h2>Automatic voice joining</h2><p>Run <code>;play</code> while you are in a voice channel and the bot connects there automatically.</p></article>
+<article class="card"><h2>Music queue</h2><p>Add tracks, view upcoming requests, skip tracks, or stop playback.</p></article>
+<article class="card"><h2>Simple controls</h2><p>Use <code>;pause</code>, <code>;resume</code>, <code>;skip</code>, <code>;stop</code>, <code>;queue</code>, and <code>;help</code>.</p></article>
+</section>
+</main>
+<footer><div class="wrap">Eternal Beats is an independent project and is not affiliated with, endorsed by, or sponsored by Discord, YouTube, or Google. © 2026 Eternal Beats.</div></footer>
+</body>
+</html>
